@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 800 240" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFCC00"/>
+      <stop offset="50%" stop-color="#FF6F91"/>
+      <stop offset="100%" stop-color="#FF1AFF"/>
+    </linearGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000000" opacity="0.15"/>
+    </pattern>
+    <style>
+      .blink { animation: blink 1.1s steps(1) infinite; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <rect width="800" height="240" fill="#141439"/>
+
+  <circle cx="665" cy="70" r="46" fill="url(#sun)"/>
+  <rect x="605" y="78" width="120" height="5" fill="#141439"/>
+  <rect x="605" y="90" width="120" height="5" fill="#141439"/>
+  <rect x="605" y="103" width="120" height="7" fill="#141439"/>
+  <rect x="605" y="118" width="120" height="9" fill="#141439"/>
+
+  <g stroke="#8080FF" stroke-width="1.5" opacity="0.75" fill="none">
+    <line x1="40" y1="240" x2="400" y2="130"/>
+    <line x1="150" y1="240" x2="400" y2="130"/>
+    <line x1="270" y1="240" x2="400" y2="130"/>
+    <line x1="530" y1="240" x2="400" y2="130"/>
+    <line x1="650" y1="240" x2="400" y2="130"/>
+    <line x1="760" y1="240" x2="400" y2="130"/>
+    <line x1="10" y1="240" x2="790" y2="240"/>
+    <line x1="95" y1="210" x2="705" y2="210"/>
+    <line x1="170" y1="185" x2="630" y2="185"/>
+    <line x1="235" y1="165" x2="565" y2="165"/>
+    <line x1="290" y1="148" x2="510" y2="148"/>
+  </g>
+
+  <rect width="800" height="240" fill="url(#scan)"/>
+
+  <text x="40" y="68" font-family="Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif" font-weight="bold" font-size="50" fill="#FF1AFF" stroke="#FFCC00" stroke-width="2" paint-order="stroke fill">YAHYA</text>
+  <text x="42" y="93" font-family="'Courier New', Courier, monospace" font-size="14" fill="#8FE1FF" letter-spacing="2">TECHNICAL CO-FOUNDER — FOSTER</text>
+  <text x="42" y="118" font-family="'Courier New', Courier, monospace" font-size="15" fill="#FFCC00">&gt; PRESS START TO CONTINUE</text>
+  <rect class="blink" x="288" y="104" width="10" height="17" fill="#FFCC00"/>
+</svg>
